@@ -1,0 +1,24 @@
+.venv/
+.venv-dora/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+data/
+.scratch/us-local-ai-trader/reference/
+*.log
+
+# Local account reports and generated review/training records.
+/검토보고서/
+/.scratch/*/*
+!/.scratch/*/spec.md
+!/.scratch/*/issues/
+!/.scratch/day-trader-supervision/installation-audit.json
+!/.scratch/supervision-research-bundles/import-audit.json
+!/.scratch/supervision-research-bundles/reading-coverage.json
+
