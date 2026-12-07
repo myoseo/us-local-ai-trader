@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "record_id": "ACME-00000000000000000000000000000000",
+  "reviewed_at": "2026-10-30T12:00:00+09:00",
+  "verdict": "insufficient_data",
+  "assessment": "예제입니다. 실제 원본 판단기록을 읽은 뒤 당시 입력과 제안을 평가합니다.",
+  "lesson": "예제입니다. 검토에서 확인한 재사용 가능한 교훈으로 바꿉니다.",
+  "outcome_status": "not_observed",
+  "outcome_evidence": "아직 실제 체결과 이후 시세를 확인하지 않았습니다.",
+  "enabled": false
+}

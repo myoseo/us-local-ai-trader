@@ -1,0 +1,7 @@
+# Install CUDA PyTorch separately using the official cu128 index.
+transformers>=4.51,<6
+peft>=0.17,<1
+accelerate>=1,<3
+bitsandbytes>=0.46,<1
+safetensors>=0.5,<1
+sentencepiece>=0.2,<1

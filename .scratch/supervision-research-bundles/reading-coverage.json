@@ -1,0 +1,168 @@
+{
+  "studied_on_kst": "2026-10-30",
+  "purpose": "Review methodology study, not exhaustive code audit, model training or runtime verification",
+  "ai_berkshire": [
+    {
+      "skill": "bottleneck-hunter",
+      "sha256": "84435e4848562bd693cd41beff73a00a9adf8809ff3d316ca5687c314c583c02",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "deep-company-series",
+      "sha256": "e98f1c19023f5515ff5be0f5796cb529d3ca9a7dd5ed50e992495cbe17641d2d",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "dyp-ask",
+      "sha256": "409e20ccfb114da5f0ecfe24d4e3f68ed951c5c2a97c0e067b0d1b97acc03d67",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "earnings-review",
+      "sha256": "2a5b59925606c5df03522d048f89ed8dee64dbd186a1bfa514d8d9f2fc2a1eec",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "earnings-team",
+      "sha256": "959406ac222b752227dff2a9e78604d52bf5610e7f59227d036c7090ed964d87",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "era-alpha",
+      "sha256": "707e310a0a0677d18557aaaf0b98f326a6409aa84c21799476592b909c697098",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "financial-data",
+      "sha256": "fb051c5b6026ac992daf495a5b5c7f3c41114e8228f326ac508af9d0d6e9bf59",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "income-investment",
+      "sha256": "683ac1947d3bc7007f2b6a0866514ed9ad33b1fea6a1c023d4ca3996bcf61e0f",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "industry-funnel",
+      "sha256": "042cd59b274f54f0f11935bee2e23592e03cd92895e2a5f47e0ac58232eae1c5",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "industry-research",
+      "sha256": "39bca0b2dc0f8f828196a6b1bd0116eaae539828c7cd7295dce0abbec2c8fdf0",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "investment-checklist",
+      "sha256": "109f9df7f7264571f597bda5da7f26ddafaec34f364138476bc1e229ffd56a0b",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "investment-memo-craft",
+      "sha256": "2d6217f3589fc394e621f50ceb29ec7917f59c898870ed19db9d97d5ab8f4576",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "investment-research",
+      "sha256": "e5bc942d6d1701bb3c870c3b9cd61f945831926229a35a88d6b555e63df8b25a",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "investment-team",
+      "sha256": "4b5060622c325111053edb75e521684da3749cf6bfc7090618f5bd47fd9a307f",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "management-deep-dive",
+      "sha256": "77cd31f1fa8184ca8a0eb6b3573d9107d7cede0a9a78ba4dcb4dda4063024787",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "news-pulse",
+      "sha256": "53d8c0301d5ddd828e1cbbe803acd0ba87e610e820384d5738d8409adbf1395b",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "portfolio-review",
+      "sha256": "7261b78e857f86bff6196571a4a17dbeb0d8bf2a8093d9dedb71de05fc2fa486",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "private-company-research",
+      "sha256": "2b708ce0544985b0a0fcf292a76007fd51a4defe9456d0ae252ff4ecb8b153ac",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    },
+    {
+      "skill": "quality-screen",
+      "sha256": "ea302e077cbf1ce635edcaab304bea1041ddc0557a350dfde8608bd52aeb103e",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "thesis-drift",
+      "sha256": "28363374d4b03714bdc9f6b44a9aef0ebf6db0c45562f7d02a939249cf722a79",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "thesis-tracker",
+      "sha256": "08b70c839788dae680fa9503fde675e497364495b0b9ba8fb87505d6108b5017",
+      "coverage": "frontmatter, structure, decision rules, evidence requirements, scope; deeper main-body and targeted-section reading",
+      "runtime_executed": false
+    },
+    {
+      "skill": "wechat-article",
+      "sha256": "6b769fffc2cb3e27f83963f1f2afa9e0e6520fa7a4dd1dd7233a614331aa796e",
+      "coverage": "frontmatter, structure, mandatory/uncertainty rules and selected methodology sections",
+      "runtime_executed": false
+    }
+  ],
+  "tradingagents": {
+    "revision": "c4544913a14ed3df5f1ed7b9e8483270ce20682a",
+    "read_files_or_relevant_sections": [
+      "README.md",
+      "tradingagents/graph/setup.py",
+      "tradingagents/graph/conditional_logic.py",
+      "tradingagents/agents/analysts/market_analyst.py",
+      "tradingagents/agents/analysts/fundamentals_analyst.py",
+      "tradingagents/agents/analysts/news_analyst.py",
+      "tradingagents/agents/analysts/sentiment_analyst.py",
+      "tradingagents/agents/researchers/bull_researcher.py",
+      "tradingagents/agents/researchers/bear_researcher.py",
+      "tradingagents/agents/managers/research_manager.py",
+      "tradingagents/agents/managers/portfolio_manager.py",
+      "tradingagents/agents/trader/trader.py",
+      "tradingagents/agents/risk_mgmt/aggressive_debator.py",
+      "tradingagents/agents/risk_mgmt/conservative_debator.py",
+      "tradingagents/agents/risk_mgmt/neutral_debator.py",
+      "tradingagents/memory/reflection.py",
+      "tradingagents/memory/settlement.py",
+      "tradingagents/memory/log.py",
+      "tradingagents/dataflows/date_window.py",
+      "tradingagents/agents/schemas.py",
+      "tradingagents/agents/structured.py",
+      "tradingagents/graph/trading_graph.py",
+      "tradingagents/backtest.py"
+    ],
+    "focus": "12 role factories, routing, schemas and fallback, point-in-time boundaries, outcome/reflection limits"
+  },
+  "helper_review": "imports and relevant arithmetic/report-audit/terminal-value sections inspected; external tools not executed"
+}

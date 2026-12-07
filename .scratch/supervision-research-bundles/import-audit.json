@@ -1,0 +1,1819 @@
+{
+  "checked_on_kst": "2026-10-30",
+  "zip": {
+    "source": "C:\\Users\\USER\\Downloads\\62340e7ffcec-AI__plugin.zip",
+    "name": "ai-berkshire",
+    "version": "1.0.0",
+    "license": "MIT",
+    "archive_sha256": "84075130ad4e6ec2cd1e89bc0b1a602ecd33830c853aaabedf65cc7bad8f75f8",
+    "files": [
+      {
+        "path": ".claude-plugin/plugin.json",
+        "sha256": "25896a22144c63aa7ea64b302c8c808c9cc37ae2bb2d8c7d2a6b3c0ad57dcc3c",
+        "size": 191
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "81b843bec8a087f4c20e5be8ad744cfe1a169dc0b4f0147cbe61e6cd3da39981",
+        "size": 1063
+      },
+      {
+        "path": "README_EN.md",
+        "sha256": "bc62018b488492aad24f86e7f7e50afa46a40e649dc8225c0bf7f29bd1991518",
+        "size": 35517
+      },
+      {
+        "path": "skills/bottleneck-hunter/SKILL.md",
+        "sha256": "84435e4848562bd693cd41beff73a00a9adf8809ff3d316ca5687c314c583c02",
+        "size": 20013
+      },
+      {
+        "path": "skills/deep-company-series/SKILL.md",
+        "sha256": "e98f1c19023f5515ff5be0f5796cb529d3ca9a7dd5ed50e992495cbe17641d2d",
+        "size": 15805
+      },
+      {
+        "path": "skills/dyp-ask/SKILL.md",
+        "sha256": "409e20ccfb114da5f0ecfe24d4e3f68ed951c5c2a97c0e067b0d1b97acc03d67",
+        "size": 9754
+      },
+      {
+        "path": "skills/earnings-review/SKILL.md",
+        "sha256": "2a5b59925606c5df03522d048f89ed8dee64dbd186a1bfa514d8d9f2fc2a1eec",
+        "size": 10197
+      },
+      {
+        "path": "skills/earnings-team/SKILL.md",
+        "sha256": "959406ac222b752227dff2a9e78604d52bf5610e7f59227d036c7090ed964d87",
+        "size": 18036
+      },
+      {
+        "path": "skills/era-alpha/SKILL.md",
+        "sha256": "707e310a0a0677d18557aaaf0b98f326a6409aa84c21799476592b909c697098",
+        "size": 7844
+      },
+      {
+        "path": "skills/financial-data/SKILL.md",
+        "sha256": "fb051c5b6026ac992daf495a5b5c7f3c41114e8228f326ac508af9d0d6e9bf59",
+        "size": 8669
+      },
+      {
+        "path": "skills/income-investment/SKILL.md",
+        "sha256": "683ac1947d3bc7007f2b6a0866514ed9ad33b1fea6a1c023d4ca3996bcf61e0f",
+        "size": 11902
+      },
+      {
+        "path": "skills/industry-funnel/SKILL.md",
+        "sha256": "042cd59b274f54f0f11935bee2e23592e03cd92895e2a5f47e0ac58232eae1c5",
+        "size": 11473
+      },
+      {
+        "path": "skills/industry-research/SKILL.md",
+        "sha256": "39bca0b2dc0f8f828196a6b1bd0116eaae539828c7cd7295dce0abbec2c8fdf0",
+        "size": 10655
+      },
+      {
+        "path": "skills/investment-checklist/SKILL.md",
+        "sha256": "109f9df7f7264571f597bda5da7f26ddafaec34f364138476bc1e229ffd56a0b",
+        "size": 11092
+      },
+      {
+        "path": "skills/investment-memo-craft/SKILL.md",
+        "sha256": "2d6217f3589fc394e621f50ceb29ec7917f59c898870ed19db9d97d5ab8f4576",
+        "size": 9941
+      },
+      {
+        "path": "skills/investment-memo-craft/agents/openai.yaml",
+        "sha256": "a71e20f099588f0dbafd542184f0ce70b3f5e4c974c4ab4e3169ad3e1822c242",
+        "size": 227
+      },
+      {
+        "path": "skills/investment-research/SKILL.md",
+        "sha256": "e5bc942d6d1701bb3c870c3b9cd61f945831926229a35a88d6b555e63df8b25a",
+        "size": 17750
+      },
+      {
+        "path": "skills/investment-team/SKILL.md",
+        "sha256": "4b5060622c325111053edb75e521684da3749cf6bfc7090618f5bd47fd9a307f",
+        "size": 12421
+      },
+      {
+        "path": "skills/management-deep-dive/SKILL.md",
+        "sha256": "77cd31f1fa8184ca8a0eb6b3573d9107d7cede0a9a78ba4dcb4dda4063024787",
+        "size": 11697
+      },
+      {
+        "path": "skills/news-pulse/SKILL.md",
+        "sha256": "53d8c0301d5ddd828e1cbbe803acd0ba87e610e820384d5738d8409adbf1395b",
+        "size": 13217
+      },
+      {
+        "path": "skills/portfolio-review/SKILL.md",
+        "sha256": "7261b78e857f86bff6196571a4a17dbeb0d8bf2a8093d9dedb71de05fc2fa486",
+        "size": 8579
+      },
+      {
+        "path": "skills/private-company-research/SKILL.md",
+        "sha256": "2b708ce0544985b0a0fcf292a76007fd51a4defe9456d0ae252ff4ecb8b153ac",
+        "size": 46675
+      },
+      {
+        "path": "skills/quality-screen/SKILL.md",
+        "sha256": "ea302e077cbf1ce635edcaab304bea1041ddc0557a350dfde8608bd52aeb103e",
+        "size": 8525
+      },
+      {
+        "path": "skills/thesis-drift/SKILL.md",
+        "sha256": "28363374d4b03714bdc9f6b44a9aef0ebf6db0c45562f7d02a939249cf722a79",
+        "size": 10735
+      },
+      {
+        "path": "skills/thesis-tracker/SKILL.md",
+        "sha256": "08b70c839788dae680fa9503fde675e497364495b0b9ba8fb87505d6108b5017",
+        "size": 9080
+      },
+      {
+        "path": "skills/wechat-article/SKILL.md",
+        "sha256": "6b769fffc2cb3e27f83963f1f2afa9e0e6520fa7a4dd1dd7233a614331aa796e",
+        "size": 11171
+      },
+      {
+        "path": "tools/ashare_data.py",
+        "sha256": "06423674e1287bfeb61ae9ab06bba32048ae7a6f4098794631ca8e2b48b68503",
+        "size": 12845
+      },
+      {
+        "path": "tools/financial_rigor.py",
+        "sha256": "dee5c9de8c2dd71f1fd1cd7467dda6e5315ffa98132b82ce393b3e3e8c74fce7",
+        "size": 17844
+      },
+      {
+        "path": "tools/log-command.sh",
+        "sha256": "aa89ff46da161e2ec8b12c8ad7fc96f1f2d91142ee6b7ad840b985a851fab9e4",
+        "size": 1049
+      },
+      {
+        "path": "tools/momentum_backtest.py",
+        "sha256": "0a93eaf20a184b4ad7777f799bef6fa9109753dbd2d56eaf10fd795a85adfd99",
+        "size": 15926
+      },
+      {
+        "path": "tools/momentum_backtest_v2.py",
+        "sha256": "d51f47a9f5308ca1eda9e72ea4f2369b188a325f03cb8a7660a3452a179f4031",
+        "size": 17754
+      },
+      {
+        "path": "tools/morningstar_fair_value.py",
+        "sha256": "ca01d7c1c6a3e5e9aa2bcbe03a0a40f8e75bf0eb342dad7c23fa1d82c90d3b43",
+        "size": 5587
+      },
+      {
+        "path": "tools/report_audit.py",
+        "sha256": "8848c1f4db06cd7145c519161d15e895ce14b39a437bd8859b72ba74b94b7e7b",
+        "size": 22091
+      },
+      {
+        "path": "tools/reports_index.py",
+        "sha256": "fd5fe768f7d4043dfc96f15d0baabae5a57efd1186f1c9d15b6ed041ab81a9ee",
+        "size": 16408
+      },
+      {
+        "path": "tools/star-history-logo.png",
+        "sha256": "02d30436a381b85e3e8beda75b06bd40ab98b14a419f293688ef32931b639bad",
+        "size": 4185
+      },
+      {
+        "path": "tools/star_history_chart.py",
+        "sha256": "f6cf6181547bfff2aa10175c83b38f98246f3faf05102202cffdfb1a7471b054",
+        "size": 14952
+      },
+      {
+        "path": "tools/stock_screener.py",
+        "sha256": "bdfe5993e23788750fcb2773330ccb110dde3bf8f544b444182290f750c7d379",
+        "size": 13647
+      },
+      {
+        "path": "tools/terminal_value.py",
+        "sha256": "311a3eb0ff00facabb8d1f86b341aef14bf8c5e64c8ebce2d110fe11f3ea38de",
+        "size": 29242
+      },
+      {
+        "path": "tools/twstock_data.py",
+        "sha256": "28436bff2324356dbaa2da7ec313d67a158e6609e387fddb2d649285f2ec2459",
+        "size": 15495
+      },
+      {
+        "path": "tools/xkcd.woff",
+        "sha256": "8268cf96f833c66a212f714d72141d77eaff4f9b30532b356300b655c2cfbf54",
+        "size": 40056
+      },
+      {
+        "path": "tools/xueqiu_scraper.py",
+        "sha256": "1d14c4c7a607edd7114a61d5f0337a3b5f0846d490345ff37fdd314adbeadb42",
+        "size": 17167
+      }
+    ],
+    "skill_count": 22
+  },
+  "tradingagents": {
+    "repository": "https://github.com/TauricResearch/TradingAgents",
+    "revision": "c4544913a14ed3df5f1ed7b9e8483270ce20682a",
+    "license": "Apache-2.0",
+    "archive_sha256": "d1fc7f149b0df3bd4f79f91ffd42569fda7555255bbc10eadfe0e508af625745",
+    "files": [
+      {
+        "path": ".dockerignore",
+        "sha": "b3c7de12465b74428517bf116b55e088ff10639b",
+        "size": 137,
+        "verified": true
+      },
+      {
+        "path": ".env.enterprise.example",
+        "sha": "4f7bda3ddb7275ffa753b60e5aa25ce89f08bb08",
+        "size": 203,
+        "verified": true
+      },
+      {
+        "path": ".env.example",
+        "sha": "eaa51ca6578f2c7d78a44432f1fe60888487f13f",
+        "size": 3015,
+        "verified": true
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/bug-report.yml",
+        "sha": "0fd6fadf9cf7b1b7382fa15b712a48ddff1f957b",
+        "size": 1733,
+        "verified": true
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/config.yml",
+        "sha": "f0f16c44a17a136f9f355c18c69490284bd72b19",
+        "size": 394,
+        "verified": true
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/data-issue.yml",
+        "sha": "381ebb36591a6f82924bbad7b5680c3e20b62b3f",
+        "size": 1573,
+        "verified": true
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/feature-request.yml",
+        "sha": "ba8530d618c1436f2ada1accf1387191b1ee100e",
+        "size": 773,
+        "verified": true
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "sha": "48cd4b255f935fc4724f749ad0de5abadcd40404",
+        "size": 1999,
+        "verified": true
+      },
+      {
+        "path": ".github/workflows/release-assets.yml",
+        "sha": "4f7864eae78e2267e422b66262ce32f5f02d5ea4",
+        "size": 2258,
+        "verified": true
+      },
+      {
+        "path": ".gitignore",
+        "sha": "9eddc67200407c5cd739fa78e994b3c21f632a04",
+        "size": 4670,
+        "verified": true
+      },
+      {
+        "path": "CHANGELOG.md",
+        "sha": "291769b301565f91d86b2035275a1e58bceab02c",
+        "size": 53618,
+        "verified": true
+      },
+      {
+        "path": "Dockerfile",
+        "sha": "7d00068762c302381eb1b2717e932c7a8b085bfa",
+        "size": 712,
+        "verified": true
+      },
+      {
+        "path": "LICENSE",
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "size": 11357,
+        "verified": true
+      },
+      {
+        "path": "README.md",
+        "sha": "a9ddf10db162f608af4d3387b8a7dd35bc4d1a13",
+        "size": 27608,
+        "verified": true
+      },
+      {
+        "path": "assets/TauricResearch.png",
+        "sha": "3e88994de4bec2add6d030676245c88374d96f99",
+        "size": 63581,
+        "verified": true
+      },
+      {
+        "path": "assets/analyst.png",
+        "sha": "9c89a6ee3952ce4aee27036411f0bf5e158e84c8",
+        "size": 216595,
+        "verified": true
+      },
+      {
+        "path": "assets/cli/cli_init.png",
+        "sha": "eeb2b637a831565adb50bcd622f766725d8ab300",
+        "size": 245297,
+        "verified": true
+      },
+      {
+        "path": "assets/cli/cli_news.png",
+        "sha": "b5d33bea42babc7e1b21b518f3ed09a2331e5b82",
+        "size": 831209,
+        "verified": true
+      },
+      {
+        "path": "assets/cli/cli_technical.png",
+        "sha": "5fd363adb48ac778e505638632aff2257c63d6db",
+        "size": 793084,
+        "verified": true
+      },
+      {
+        "path": "assets/cli/cli_transaction.png",
+        "sha": "ab36d2bc3a4eba6dcce700cdb064f2abd0be12f8",
+        "size": 810243,
+        "verified": true
+      },
+      {
+        "path": "assets/researcher.png",
+        "sha": "83015341afd5a002b99b084de3e6a7f3386b5d8f",
+        "size": 140473,
+        "verified": true
+      },
+      {
+        "path": "assets/risk.png",
+        "sha": "5708dc49a4cbbc44d807512a46c0ec361563af08",
+        "size": 165683,
+        "verified": true
+      },
+      {
+        "path": "assets/schema.png",
+        "sha": "549f8c5bcd4107a9e9adc786e79aea8d08276ea5",
+        "size": 365329,
+        "verified": true
+      },
+      {
+        "path": "assets/trader.png",
+        "sha": "2bd7f51dc7ea813c8fe557a25c7afa2ce801d348",
+        "size": 161842,
+        "verified": true
+      },
+      {
+        "path": "cli/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "cli/display.py",
+        "sha": "0f9bd094374afcd374409cb96c5fc80d825b4b42",
+        "size": 23542,
+        "verified": true
+      },
+      {
+        "path": "cli/main.py",
+        "sha": "ecf0030183955bb1fb4a4726b7589dcf6d7d01c4",
+        "size": 8780,
+        "verified": true
+      },
+      {
+        "path": "cli/models.py",
+        "sha": "244f5d40d09cfd1b5c563d165729f9ca53efc089",
+        "size": 359,
+        "verified": true
+      },
+      {
+        "path": "cli/prefs.py",
+        "sha": "7f9d7801751bb50a6634f68986dc91ff133d1ab1",
+        "size": 4013,
+        "verified": true
+      },
+      {
+        "path": "cli/prompts.py",
+        "sha": "31fbb9d1d7525d10abb57624bc9e356e96d62d58",
+        "size": 31196,
+        "verified": true
+      },
+      {
+        "path": "cli/run.py",
+        "sha": "dc934dd4274550978dda7adce2a64254c09c87a4",
+        "size": 22177,
+        "verified": true
+      },
+      {
+        "path": "cli/selections.py",
+        "sha": "76426dc38dd2d56460759f5f396937c85ec294a0",
+        "size": 16289,
+        "verified": true
+      },
+      {
+        "path": "cli/static/welcome.txt",
+        "sha": "f2cf641d102b2f4024205ef5faa0538189a471cd",
+        "size": 427,
+        "verified": true
+      },
+      {
+        "path": "cli/stats_handler.py",
+        "sha": "8e2e83bd37ba8239bceb8006fdb5ef1af12c5ba1",
+        "size": 2354,
+        "verified": true
+      },
+      {
+        "path": "cli/updates.py",
+        "sha": "70bffbc8f09723093849a229d624ba733834e6e9",
+        "size": 8855,
+        "verified": true
+      },
+      {
+        "path": "docker-compose.yml",
+        "sha": "76cf0fe20d1ab79f0670edd739bc104edf437fa1",
+        "size": 726,
+        "verified": true
+      },
+      {
+        "path": "main.py",
+        "sha": "105e24f0e0427cde690f8e2853ebf2c368535609",
+        "size": 655,
+        "verified": true
+      },
+      {
+        "path": "pyproject.toml",
+        "sha": "70dcce013d178be8fea4af7e5755a367438f398c",
+        "size": 2477,
+        "verified": true
+      },
+      {
+        "path": "requirements.txt",
+        "sha": "2f10e6147f0754aae3814435d873d29cd9506313",
+        "size": 147,
+        "verified": true
+      },
+      {
+        "path": "tests/__init__.py",
+        "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+        "size": 1,
+        "verified": true
+      },
+      {
+        "path": "tests/conftest.py",
+        "sha": "ffd70a3c3af031e11bb8fccc7b7fecd3239aa66f",
+        "size": 4704,
+        "verified": true
+      },
+      {
+        "path": "tests/test_alpha_vantage_hardening.py",
+        "sha": "716bcbb4faf711bcff6820cdddba50b0ff803453",
+        "size": 9799,
+        "verified": true
+      },
+      {
+        "path": "tests/test_analyst_execution.py",
+        "sha": "213189c4be1d72bb8706dae77730b2df4f86ccfe",
+        "size": 1323,
+        "verified": true
+      },
+      {
+        "path": "tests/test_anthropic_effort.py",
+        "sha": "7677eb936c29aa25fcf2536dcb293efef0cc37f9",
+        "size": 4120,
+        "verified": true
+      },
+      {
+        "path": "tests/test_api_key_env.py",
+        "sha": "e973032ce7b2e6f76820b67b23b0cc949a659910",
+        "size": 7125,
+        "verified": true
+      },
+      {
+        "path": "tests/test_azure_client.py",
+        "sha": "9252b04ac5273fe0289e7efba625b196bceeacae",
+        "size": 1075,
+        "verified": true
+      },
+      {
+        "path": "tests/test_backtest.py",
+        "sha": "6a06d88d805c0f27248782f80617074029672da6",
+        "size": 13775,
+        "verified": true
+      },
+      {
+        "path": "tests/test_bedrock_provider.py",
+        "sha": "12a3c952d9f7e34a0a37cebade45fd01973769b9",
+        "size": 3106,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cache_writes.py",
+        "sha": "0cea79a1696f2263b65f00be4c0d805c173e0910",
+        "size": 5441,
+        "verified": true
+      },
+      {
+        "path": "tests/test_capabilities.py",
+        "sha": "1cd396eaadceed8b2b2557d03be3c58fd67f6cf6",
+        "size": 7372,
+        "verified": true
+      },
+      {
+        "path": "tests/test_chatgpt_auth.py",
+        "sha": "1c8729a7d7d4d2c00f55477b8f6f841dfca93674",
+        "size": 17701,
+        "verified": true
+      },
+      {
+        "path": "tests/test_chatgpt_provider.py",
+        "sha": "de02ce6805ef4ae43a18307bc8f33e2c70b57c38",
+        "size": 11734,
+        "verified": true
+      },
+      {
+        "path": "tests/test_checkpoint_lifecycle.py",
+        "sha": "5bc8ff694cb1f680451dc2ba03781287e2a9366d",
+        "size": 5820,
+        "verified": true
+      },
+      {
+        "path": "tests/test_checkpoint_resume.py",
+        "sha": "ae21500f00567f49acedd8dcbed1dd66c3fa3954",
+        "size": 10711,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_commands.py",
+        "sha": "eda137fadd12f293d0116eebc40de2472d566e9c",
+        "size": 9312,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_config_precedence.py",
+        "sha": "8e9fa3bff5c8fc568ab15a3254234e5134f260e3",
+        "size": 5470,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_display.py",
+        "sha": "702a31c8f8194e73fc24dfc7af45447cb1add58e",
+        "size": 6394,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_env_skip.py",
+        "sha": "3a8420945be484bafee261f8b267b8fd9f6e94db",
+        "size": 7438,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_headless.py",
+        "sha": "15580f7aabb1eb3eb3254376649aa39b2ee7cb10",
+        "size": 14340,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_memory_log.py",
+        "sha": "9e7f66f7c1817b94aec0a29b416da8f2fad0d475",
+        "size": 7549,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_no_console.py",
+        "sha": "68063c9b2bb36db4deeb59a9c9c1b478a1021e63",
+        "size": 2137,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_prefs.py",
+        "sha": "a8a897b8e94687b8fc7da17f5fecece6457e331b",
+        "size": 6754,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_symbol_handling.py",
+        "sha": "da2d6c34cc6fc6eb6d2d576cc3d06e1c38c5b97a",
+        "size": 2845,
+        "verified": true
+      },
+      {
+        "path": "tests/test_cli_updates.py",
+        "sha": "cb920c6105b850bc8bc035f84413fb551e26d5ec",
+        "size": 15704,
+        "verified": true
+      },
+      {
+        "path": "tests/test_crypto_asset_mode.py",
+        "sha": "7d8d6ee0cb66fe9c9098c1937923a902615b4f5c",
+        "size": 1766,
+        "verified": true
+      },
+      {
+        "path": "tests/test_dataflows_config.py",
+        "sha": "03b691e92ae751e8123442da652847136036a8ca",
+        "size": 7493,
+        "verified": true
+      },
+      {
+        "path": "tests/test_date_boundaries.py",
+        "sha": "9d530088277895060dbca695a9b971d4be2f3123",
+        "size": 2218,
+        "verified": true
+      },
+      {
+        "path": "tests/test_debate_opening.py",
+        "sha": "7e03968493fbff485901506fb0edef9eb3dc0bfc",
+        "size": 4157,
+        "verified": true
+      },
+      {
+        "path": "tests/test_deepseek_reasoning.py",
+        "sha": "5ba719e426586b74a2e2d1a71071a02d1af1d44d",
+        "size": 9927,
+        "verified": true
+      },
+      {
+        "path": "tests/test_env_overrides.py",
+        "sha": "3680f7ad6af5bf807a082d2a55dd80ab59cb8838",
+        "size": 5331,
+        "verified": true
+      },
+      {
+        "path": "tests/test_fred.py",
+        "sha": "19c1dba164281582bf62761a2d9096c54dd0e955",
+        "size": 13886,
+        "verified": true
+      },
+      {
+        "path": "tests/test_fundamentals_lookahead.py",
+        "sha": "6852dc3d1be33dce5b6109889b4328f6953a4ec0",
+        "size": 5398,
+        "verified": true
+      },
+      {
+        "path": "tests/test_fundamentals_units.py",
+        "sha": "febebe4bd4daf11b297d029ab6ff6d94e7c8cccd",
+        "size": 3418,
+        "verified": true
+      },
+      {
+        "path": "tests/test_get_scrubbed.py",
+        "sha": "d154180205c6692653e80a984a65a5c52d8e204c",
+        "size": 2469,
+        "verified": true
+      },
+      {
+        "path": "tests/test_google_api_key.py",
+        "sha": "9bad87cea0b6f269cab571eb3a5de25cf73f00ad",
+        "size": 1167,
+        "verified": true
+      },
+      {
+        "path": "tests/test_google_thinking_level.py",
+        "sha": "1bcd51e27250c93bac7965255218c2e6806fb8f9",
+        "size": 2583,
+        "verified": true
+      },
+      {
+        "path": "tests/test_graph_end_to_end.py",
+        "sha": "b55562e0d299d360bb40f00be4b1b10f8ec2852c",
+        "size": 17955,
+        "verified": true
+      },
+      {
+        "path": "tests/test_i18n_coverage.py",
+        "sha": "4a989302c6268f7111cb17fca033d691e2701da1",
+        "size": 2655,
+        "verified": true
+      },
+      {
+        "path": "tests/test_instrument_identity.py",
+        "sha": "c4216f110a8a389782603452c768fc9993fb4335",
+        "size": 5481,
+        "verified": true
+      },
+      {
+        "path": "tests/test_layering.py",
+        "sha": "21206ed44983b9bdd52a31492c83fcf3f9e7afd7",
+        "size": 1133,
+        "verified": true
+      },
+      {
+        "path": "tests/test_llm_max_retries.py",
+        "sha": "1baad090515b5dfe92a4d206828dd1ce7cea2a03",
+        "size": 3242,
+        "verified": true
+      },
+      {
+        "path": "tests/test_llm_max_tokens.py",
+        "sha": "d4007f164042c39775e7298e9c75d4e097ae2ae1",
+        "size": 4156,
+        "verified": true
+      },
+      {
+        "path": "tests/test_memory_log.py",
+        "sha": "d446fd8a965125bf8f3f34dbd692e18ccc8e37c1",
+        "size": 65572,
+        "verified": true
+      },
+      {
+        "path": "tests/test_memory_pointintime.py",
+        "sha": "c61a1d707fc21cc65ffeb8cdd62b1aff0fab5d7b",
+        "size": 3976,
+        "verified": true
+      },
+      {
+        "path": "tests/test_minimax.py",
+        "sha": "62f5072f6c62892816627e250f92ad7105e2df3a",
+        "size": 2926,
+        "verified": true
+      },
+      {
+        "path": "tests/test_model_validation.py",
+        "sha": "4f6ded8fa97ff630891a2bac3ea7c1577e0a7373",
+        "size": 3823,
+        "verified": true
+      },
+      {
+        "path": "tests/test_news_analyst_prompt.py",
+        "sha": "9b024121a873a79d8ec46a23779f092db7aed441",
+        "size": 804,
+        "verified": true
+      },
+      {
+        "path": "tests/test_news_lookahead.py",
+        "sha": "98db2bdbeaa5fd6e59175cf53eb7de047b576676",
+        "size": 17424,
+        "verified": true
+      },
+      {
+        "path": "tests/test_no_data_handling.py",
+        "sha": "744e024bcb4063e886383976530ddf60b048bbf9",
+        "size": 4444,
+        "verified": true
+      },
+      {
+        "path": "tests/test_ohlcv_cache_freshness.py",
+        "sha": "da905e3838ff9d57479b5a1d4d84a4e5c167a9d6",
+        "size": 4525,
+        "verified": true
+      },
+      {
+        "path": "tests/test_ohlcv_date_column.py",
+        "sha": "c3a2438269705905eba6db576ebad1093161a72c",
+        "size": 3046,
+        "verified": true
+      },
+      {
+        "path": "tests/test_ohlcv_latest_bar.py",
+        "sha": "7b48b5894e67fe9a8479f97985025f33462751a8",
+        "size": 9047,
+        "verified": true
+      },
+      {
+        "path": "tests/test_ollama_base_url.py",
+        "sha": "f3511590aa41ef22cb1dafbd1032c7f74e6f0b75",
+        "size": 6694,
+        "verified": true
+      },
+      {
+        "path": "tests/test_openai_compatible_provider.py",
+        "sha": "f439897099c259ee5d1fccc50ce6f4d66ac20542",
+        "size": 4310,
+        "verified": true
+      },
+      {
+        "path": "tests/test_openai_reasoning_effort.py",
+        "sha": "1d452ba27adcf1b260b0decdd9c7879522c5866d",
+        "size": 1548,
+        "verified": true
+      },
+      {
+        "path": "tests/test_openai_responses_base_url.py",
+        "sha": "f527afd1638d64fad4a4735ac15ef1ce12a0aecf",
+        "size": 1713,
+        "verified": true
+      },
+      {
+        "path": "tests/test_openrouter_model_select.py",
+        "sha": "d6d6b39c85fce6942be27d2fa2f978ceb4f98ab5",
+        "size": 5072,
+        "verified": true
+      },
+      {
+        "path": "tests/test_polymarket.py",
+        "sha": "f83e2ac07b28b2fc9c4217b8cb599fe4c6ac6e5b",
+        "size": 6029,
+        "verified": true
+      },
+      {
+        "path": "tests/test_portfolio_context.py",
+        "sha": "feef30b6253ac023b985e3e72f881ed555401443",
+        "size": 11351,
+        "verified": true
+      },
+      {
+        "path": "tests/test_post_screen.py",
+        "sha": "59f48abca7b1b7bf7a8fc50294e7bd4cbf02c5ce",
+        "size": 10259,
+        "verified": true
+      },
+      {
+        "path": "tests/test_prompt_integrity.py",
+        "sha": "db9f38a27beb537fa4dc248fa385bf2398e950f1",
+        "size": 3883,
+        "verified": true
+      },
+      {
+        "path": "tests/test_provider_registry.py",
+        "sha": "69e2b053b66a633f6245e6e50ccf9243533151b5",
+        "size": 5249,
+        "verified": true
+      },
+      {
+        "path": "tests/test_rating_integrity.py",
+        "sha": "5e67f656c17259a0b7a96009fa3f63de0a1541b6",
+        "size": 13785,
+        "verified": true
+      },
+      {
+        "path": "tests/test_reddit_fallback.py",
+        "sha": "8df9d6ad8c0421ff62e86452f70bd7ba2720d68f",
+        "size": 14655,
+        "verified": true
+      },
+      {
+        "path": "tests/test_report_html.py",
+        "sha": "d7a6dfdc721a2d52156a6b59f43d776caf997a08",
+        "size": 8372,
+        "verified": true
+      },
+      {
+        "path": "tests/test_reporting.py",
+        "sha": "a9b9a8b025d878db4f1103bd986aa963a78b39f0",
+        "size": 7355,
+        "verified": true
+      },
+      {
+        "path": "tests/test_risk_router_path_map.py",
+        "sha": "328816cba3b1ac76b57a5dd52eae347b2b37cb3d",
+        "size": 3143,
+        "verified": true
+      },
+      {
+        "path": "tests/test_safe_ticker_component.py",
+        "sha": "947f9a87baaf201d73d0811c73116ff908e515a2",
+        "size": 2202,
+        "verified": true
+      },
+      {
+        "path": "tests/test_sec_edgar.py",
+        "sha": "c5e59db9e29090779fc3562fa6a618d73f43d26e",
+        "size": 16558,
+        "verified": true
+      },
+      {
+        "path": "tests/test_signal_processing.py",
+        "sha": "7976b82395ce4e122fdcef5eb26f40ab7a8e52ad",
+        "size": 3204,
+        "verified": true
+      },
+      {
+        "path": "tests/test_social_lookahead.py",
+        "sha": "11e62c42deea750be13808e1e4e001a808524081",
+        "size": 9401,
+        "verified": true
+      },
+      {
+        "path": "tests/test_statement_knowledge_time.py",
+        "sha": "2a75b2e584fe6e3a652ed9e9c09e5f98a0f21009",
+        "size": 3453,
+        "verified": true
+      },
+      {
+        "path": "tests/test_stocktwits_resilience.py",
+        "sha": "aad640455827821ccd2837377be86674bd0268b7",
+        "size": 3942,
+        "verified": true
+      },
+      {
+        "path": "tests/test_structured_agent_prompts.py",
+        "sha": "6b2f6ff6208983d4620e06c4e6259eaaede5d2d0",
+        "size": 6497,
+        "verified": true
+      },
+      {
+        "path": "tests/test_structured_agents.py",
+        "sha": "e168c12cdfef7fc66abb46cb2f4ba25fc7b5dbb9",
+        "size": 22883,
+        "verified": true
+      },
+      {
+        "path": "tests/test_suite_isolation.py",
+        "sha": "710737c3d3ea190b76892c541784d78a54e87e2b",
+        "size": 2277,
+        "verified": true
+      },
+      {
+        "path": "tests/test_symbol_normalization_paths.py",
+        "sha": "9b4cf62d3d779b9ecadd31a24843ebd1dd101019",
+        "size": 3104,
+        "verified": true
+      },
+      {
+        "path": "tests/test_symbols.py",
+        "sha": "c27df3493c399a82ee754dce33ef912823da08c5",
+        "size": 4543,
+        "verified": true
+      },
+      {
+        "path": "tests/test_temperature_config.py",
+        "sha": "714eb5244c095f9b9f6868db08aa3097b205026d",
+        "size": 2824,
+        "verified": true
+      },
+      {
+        "path": "tests/test_ticker_symbol_handling.py",
+        "sha": "2a07e2bef193ab26f646e9e14823b0b90b966b83",
+        "size": 957,
+        "verified": true
+      },
+      {
+        "path": "tests/test_tier_providers.py",
+        "sha": "83055e39b3991ef9525aaf6e09bcf6ff59b49d1c",
+        "size": 3661,
+        "verified": true
+      },
+      {
+        "path": "tests/test_tool_date_enforcement.py",
+        "sha": "8beb479d3a035e5433ac0187183c26f3b95e7887",
+        "size": 8105,
+        "verified": true
+      },
+      {
+        "path": "tests/test_undated_tools_as_of.py",
+        "sha": "b4b5ed92078bd0ce3e39759d544a61fb80f16f0f",
+        "size": 11528,
+        "verified": true
+      },
+      {
+        "path": "tests/test_vendor_errors.py",
+        "sha": "f04eec8a184107f3f7d73bc7de3d90083a45ef42",
+        "size": 5055,
+        "verified": true
+      },
+      {
+        "path": "tests/test_vendor_routing.py",
+        "sha": "3d21759bfcc1a6fd6c6aa32f271dfb412e26f87d",
+        "size": 5390,
+        "verified": true
+      },
+      {
+        "path": "tests/test_version.py",
+        "sha": "212960b87d0095490d14c5599184447818633dfc",
+        "size": 625,
+        "verified": true
+      },
+      {
+        "path": "tests/test_yahoo_rate_limit.py",
+        "sha": "29d3b14bea8c083d93f43ba217248c411593fd09",
+        "size": 11178,
+        "verified": true
+      },
+      {
+        "path": "tests/test_yahoo_snapshot.py",
+        "sha": "804ff8970ca01a6412e6f4b72c3d3139387df001",
+        "size": 5220,
+        "verified": true
+      },
+      {
+        "path": "tests/test_yfinance_stale_ohlcv_guard.py",
+        "sha": "5acff5cfba6d29e0d7e5b8bc3038fdf814587ec2",
+        "size": 3917,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/__init__.py",
+        "sha": "e1c4209189a35c4745cf6752a4a57e326f916e1f",
+        "size": 610,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/__init__.py",
+        "sha": "169b70910fdb5b9e06638885985eb94aee041b27",
+        "size": 1261,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/fundamentals_analyst.py",
+        "sha": "961d58203f177a985ce23749cbf3db79c2fef2ac",
+        "size": 3266,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/market_analyst.py",
+        "sha": "3a95df7e8a4b51e1fbfaf83e43e7813d896a2d6a",
+        "size": 6610,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/news_analyst.py",
+        "sha": "df80d114e96a16faf3c5358bd4ab01177939ee8f",
+        "size": 3402,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/sentiment_analyst.py",
+        "sha": "1cc43097d03ecab93c7f7d4d03d58331edb50139",
+        "size": 9761,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/analysts/turn.py",
+        "sha": "3b568b22d01fa458976df508339451e148a14dd3",
+        "size": 2017,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/context.py",
+        "sha": "88a01b9d231c20f619610c8836c694cd776a2d3d",
+        "size": 9021,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/managers/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/managers/portfolio_manager.py",
+        "sha": "0537b5e80e319295ab2554c7e5c0ac832341e480",
+        "size": 4593,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/managers/research_manager.py",
+        "sha": "3bf288c60b6602a449f303fac7d27cb4b174cf61",
+        "size": 3080,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/post_screen.py",
+        "sha": "1d3d3a4b2af1442abe0f183f081d177452907386",
+        "size": 7341,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/rating.py",
+        "sha": "83f48084dcc43e5c5c18c30c6533bcb411f79a11",
+        "size": 5619,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/researchers/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/researchers/bear_researcher.py",
+        "sha": "d483e893df15647f9b4e8ef4492d8f6ffe407540",
+        "size": 3464,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/researchers/bull_researcher.py",
+        "sha": "a671d1360a1ab8ed450b0a89058511cd6f51b009",
+        "size": 3388,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/risk_mgmt/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/risk_mgmt/aggressive_debator.py",
+        "sha": "4d977dc782e6bd4e03c5acb6f8ff83c019260e1b",
+        "size": 4315,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/risk_mgmt/conservative_debator.py",
+        "sha": "e8207a890edeabb23438e3a7abda6012e8f39583",
+        "size": 4218,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/risk_mgmt/neutral_debator.py",
+        "sha": "9abd0415796c00ad1b8fc78cd314314d0b10bfc0",
+        "size": 4075,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/schemas.py",
+        "sha": "be561f2c467ab2e414f8b2c9bf206fbb2653efbc",
+        "size": 15228,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/state.py",
+        "sha": "dc48132c163c2f37e1465def23a3b954e32fb87b",
+        "size": 3155,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/structured.py",
+        "sha": "8992e535167be65451cc39ec04a58fc19cf6bdda",
+        "size": 3742,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/tools.py",
+        "sha": "e2a7eb36289dd0ba56be8c5ca142a59fa7a8eae6",
+        "size": 12092,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/trader/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/agents/trader/trader.py",
+        "sha": "8993095ec368e548d1aeb1014ebb0020a009904f",
+        "size": 4336,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/assets/tauric-logo.svg",
+        "sha": "c4a48de4cb249b7f094321e2ac09889a06166177",
+        "size": 16578,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/backtest.py",
+        "sha": "612c565b33d7df12889b53bedafc1ba00a963e74",
+        "size": 10152,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/__init__.py",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "size": 0,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/config.py",
+        "sha": "f7ae14f361453d2a61b635eaa8c67225d096a32f",
+        "size": 2516,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/date_window.py",
+        "sha": "f9bc70758ec31d1b4f176bc6b7251d916b759052",
+        "size": 8313,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/errors.py",
+        "sha": "3ea1c2a82859d71880b1c5e4b26f9eb1fc074417",
+        "size": 2294,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/files.py",
+        "sha": "d8b37fb2805868dd7b1c3fb27f1321e0fa0bbee0",
+        "size": 3014,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/net.py",
+        "sha": "4f39a73decb8a995e29d1f02d673508c78699e39",
+        "size": 1573,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/router.py",
+        "sha": "b047e7699ca3bc600fa554a7cbe46b8a1e6e7088",
+        "size": 12148,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/symbols.py",
+        "sha": "c33ba57367137fba228f65f61fd4237f82affd9e",
+        "size": 7713,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/__init__.py",
+        "sha": "3d695e66394c7f392e1aefd9627177766462caae",
+        "size": 84,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/__init__.py",
+        "sha": "d2acecda039ddbb3cf40e2773745f55ed6fd3968",
+        "size": 825,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/common.py",
+        "sha": "faa09f911cb881c8c87de86e06ba67903cd1457c",
+        "size": 6355,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/fundamentals.py",
+        "sha": "8cc90b5aec5e2afef5f8501616ee349b1dcbdf03",
+        "size": 2105,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/indicator.py",
+        "sha": "2408be42883ea1ac8a239cefe3eb63e7cdf5adfe",
+        "size": 10529,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/news.py",
+        "sha": "3b5b108640176386464f2e28c7fe9bca259978ed",
+        "size": 3256,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/alpha_vantage/stock.py",
+        "sha": "2a067167185cddba48625fa3ce7f7e5175d523ff",
+        "size": 1315,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/fred.py",
+        "sha": "d735615d7c4c71e502d9d2745843019e21f50863",
+        "size": 11106,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/polymarket.py",
+        "sha": "b6aa4e9da2f6bb61b94c210bff3c8fafa2a8753f",
+        "size": 5935,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/reddit.py",
+        "sha": "299e99e18f28c6582dabb19cc461f0427ccfb7c8",
+        "size": 14593,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/sec_edgar.py",
+        "sha": "7ed95fd7819f068d37628aa0bc6368869bc4dc65",
+        "size": 13124,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/stocktwits.py",
+        "sha": "79073982be66d3aae5ffc9619fe9bee14a4e59bf",
+        "size": 6380,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/__init__.py",
+        "sha": "a5798011ad5eadcc1bb717f5ab21066e556d3e6a",
+        "size": 79,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/common.py",
+        "sha": "e19fb9aa2324d67c93a03b0a162d2b65bcbfe32f",
+        "size": 3959,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/fundamentals.py",
+        "sha": "00698cda0448073137134a9210f625000de3a314",
+        "size": 7543,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/market.py",
+        "sha": "922b55761c070c362efe5ab0e8d8bbeeff868638",
+        "size": 12379,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/news.py",
+        "sha": "f41bca989fc66b3e1346ba179cdfeaa193849875",
+        "size": 8531,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/ohlcv.py",
+        "sha": "beb612f223899ccee5984dd79ef27c5545493208",
+        "size": 11130,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/dataflows/vendors/yahoo/snapshot.py",
+        "sha": "ab3c48bdaa20b0da9628bd20775d4d684b5f09ab",
+        "size": 5177,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/default_config.py",
+        "sha": "2ce4fadc65a1de07bc944803a7fd2d9c71a45a72",
+        "size": 11200,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/__init__.py",
+        "sha": "e3715701b3b3968f3a4435497718b1b8b0c66a95",
+        "size": 261,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/analyst_execution.py",
+        "sha": "3a4d0f70b30809c2d742624bcffc7236e20a7d57",
+        "size": 1718,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/checkpointer.py",
+        "sha": "7fc994dc4875b47b5ad1f141ef5049ee29ce824b",
+        "size": 3340,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/conditional_logic.py",
+        "sha": "2c6caca2cb0c75fb280916de531eb1f466a0955d",
+        "size": 1474,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/propagation.py",
+        "sha": "a4b58343e66d870a0d3bb6b3998788b20c5abc89",
+        "size": 2849,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/setup.py",
+        "sha": "7cb53be0cb5db90e705c762473b428ac16f1395d",
+        "size": 7969,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/graph/trading_graph.py",
+        "sha": "54c5d3f4fd47b9cc46516cfdd7cc40aecd235194",
+        "size": 24010,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/__init__.py",
+        "sha": "851a5bd973ec66390e4cbe6233721dc8d8ed88b9",
+        "size": 240,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/anthropic_client.py",
+        "sha": "ab0a21c7cd22f399f7ab3fab39bc4b5066ec98f4",
+        "size": 2923,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/api_key_env.py",
+        "sha": "058b4ff4ed47dc31ebce8980399766afc060f96a",
+        "size": 2347,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/azure_client.py",
+        "sha": "199d421bf49683ac895a701a4b4ffcdbaa17dc69",
+        "size": 1809,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/base_client.py",
+        "sha": "cb56e25f226826e43f30a82ab494e597899c6a33",
+        "size": 2069,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/bedrock_client.py",
+        "sha": "406c4ff081fb4b543890b038c6455dff44715e49",
+        "size": 3022,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/capabilities.py",
+        "sha": "e693bb5df551d090beadd1de198173344d4cc17a",
+        "size": 5981,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/chatgpt_auth.py",
+        "sha": "55bdbfa933685ee4f335cd72417bd0e4aaa0a34c",
+        "size": 18792,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/factory.py",
+        "sha": "dde1001bd94016a78e61bb85ac888ebbdb61c8de",
+        "size": 6000,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/google_client.py",
+        "sha": "78bd27baa11f49fffa254b7eeebcb349cb982cd6",
+        "size": 3083,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/model_catalog.py",
+        "sha": "52bceb86e5f55424185c4e90e4de7aa3b3de7d1c",
+        "size": 11300,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/openai_client.py",
+        "sha": "c23a2beceab156b79c45a2609c157225e47826a1",
+        "size": 19627,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/llm_clients/validators.py",
+        "sha": "a473d3c7ececd68b2a1e7e7cb40abd62ceccd9c2",
+        "size": 974,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/memory/__init__.py",
+        "sha": "04c7642304cf29c4dd76d0fd05b53bb8426f1874",
+        "size": 387,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/memory/log.py",
+        "sha": "fd6aa0d30f573e93bf2370d89812554583643d47",
+        "size": 15267,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/memory/reflection.py",
+        "sha": "cf23c639504b16b78b36cd089cbccdd79393488c",
+        "size": 3044,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/memory/settlement.py",
+        "sha": "be2e196f8111de0f8f6da667026ee33e8155a08a",
+        "size": 9560,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/portfolio.py",
+        "sha": "abbc93bca58a1df3da8dbc101aa3744e1e4dbc42",
+        "size": 3779,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/report_html.py",
+        "sha": "a304b25c608abf30c9a683dbcaabc2a98c16b939",
+        "size": 14821,
+        "verified": true
+      },
+      {
+        "path": "tradingagents/reporting.py",
+        "sha": "800f6a2a365dff67e51e3edab7c3f8160e633f70",
+        "size": 6453,
+        "verified": true
+      }
+    ],
+    "upstream_skill_count": 0
+  },
+  "installation": {
+    "ai_berkshire_skills": [
+      {
+        "name": "bottleneck-hunter",
+        "source_skill_sha256": "84435e4848562bd693cd41beff73a00a9adf8809ff3d316ca5687c314c583c02",
+        "installed_skill_sha256": "633891dc97f4589f7084f78a4ad40e5b893cac3b9da4cb66cae9b5313b718a88",
+        "path": "C:\\Users\\USER\\.codex\\skills\\bottleneck-hunter",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "deep-company-series",
+        "source_skill_sha256": "e98f1c19023f5515ff5be0f5796cb529d3ca9a7dd5ed50e992495cbe17641d2d",
+        "installed_skill_sha256": "a543a4c184b4f0550b4c17deab077ccc4cee0d4aec248c4318d81530abc178dc",
+        "path": "C:\\Users\\USER\\.codex\\skills\\deep-company-series",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "dyp-ask",
+        "source_skill_sha256": "409e20ccfb114da5f0ecfe24d4e3f68ed951c5c2a97c0e067b0d1b97acc03d67",
+        "installed_skill_sha256": "5bc616369a1123ce322cd6f30ade8944592f4e24e490ddb3475454d01f9982d9",
+        "path": "C:\\Users\\USER\\.codex\\skills\\dyp-ask",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "earnings-review",
+        "source_skill_sha256": "2a5b59925606c5df03522d048f89ed8dee64dbd186a1bfa514d8d9f2fc2a1eec",
+        "installed_skill_sha256": "0cf2a6929b499db41d8e721f9fb63e5610802483331c127c5c3ca8be4f0463d5",
+        "path": "C:\\Users\\USER\\.codex\\skills\\earnings-review",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "earnings-team",
+        "source_skill_sha256": "959406ac222b752227dff2a9e78604d52bf5610e7f59227d036c7090ed964d87",
+        "installed_skill_sha256": "3c40334bce40a700dba9045069410b87b62725455fca7ec486bd35704213a865",
+        "path": "C:\\Users\\USER\\.codex\\skills\\earnings-team",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "era-alpha",
+        "source_skill_sha256": "707e310a0a0677d18557aaaf0b98f326a6409aa84c21799476592b909c697098",
+        "installed_skill_sha256": "83460b37eeebf2e72892c8d8ca08535df6d8cb7c5194b00ef729843e6e7ae531",
+        "path": "C:\\Users\\USER\\.codex\\skills\\era-alpha",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "financial-data",
+        "source_skill_sha256": "fb051c5b6026ac992daf495a5b5c7f3c41114e8228f326ac508af9d0d6e9bf59",
+        "installed_skill_sha256": "033acf23a91b8164439e6b244652c1480f7028fc6e8ddb7195ae8384fd01dc3d",
+        "path": "C:\\Users\\USER\\.codex\\skills\\financial-data",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "income-investment",
+        "source_skill_sha256": "683ac1947d3bc7007f2b6a0866514ed9ad33b1fea6a1c023d4ca3996bcf61e0f",
+        "installed_skill_sha256": "644825f622cbaf1e70520371a5dde14aea073e851c61ffa38384a51630782a6a",
+        "path": "C:\\Users\\USER\\.codex\\skills\\income-investment",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "industry-funnel",
+        "source_skill_sha256": "042cd59b274f54f0f11935bee2e23592e03cd92895e2a5f47e0ac58232eae1c5",
+        "installed_skill_sha256": "502570b6353c921999e7c866d9dda837bcac135a6f7acad1e93ee2ef1275cbe2",
+        "path": "C:\\Users\\USER\\.codex\\skills\\industry-funnel",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "industry-research",
+        "source_skill_sha256": "39bca0b2dc0f8f828196a6b1bd0116eaae539828c7cd7295dce0abbec2c8fdf0",
+        "installed_skill_sha256": "60b4bddf2fa876486459f7e97cd63a9110248633d2d6c6e5f292e3e82229758a",
+        "path": "C:\\Users\\USER\\.codex\\skills\\industry-research",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "investment-checklist",
+        "source_skill_sha256": "109f9df7f7264571f597bda5da7f26ddafaec34f364138476bc1e229ffd56a0b",
+        "installed_skill_sha256": "b9ce7884fd19fd1e85883de09861e9ee9f7eaa1e66d280e52ca1aa733682be99",
+        "path": "C:\\Users\\USER\\.codex\\skills\\investment-checklist",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "investment-memo-craft",
+        "source_skill_sha256": "2d6217f3589fc394e621f50ceb29ec7917f59c898870ed19db9d97d5ab8f4576",
+        "installed_skill_sha256": "6a7f415f27e6a049a89f476d27ce6fc4ee5444b0501dbae1dbbe9a3987dc5c1c",
+        "path": "C:\\Users\\USER\\.codex\\skills\\investment-memo-craft",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "investment-research",
+        "source_skill_sha256": "e5bc942d6d1701bb3c870c3b9cd61f945831926229a35a88d6b555e63df8b25a",
+        "installed_skill_sha256": "1c8ed5ca153cd0e86ccd9e747867c9ca03483b5976ad3c9c4be9ed8ca0829d55",
+        "path": "C:\\Users\\USER\\.codex\\skills\\investment-research",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "investment-team",
+        "source_skill_sha256": "4b5060622c325111053edb75e521684da3749cf6bfc7090618f5bd47fd9a307f",
+        "installed_skill_sha256": "f62e8a030f900612c1b3829d6f935b2eb383e98c40576d07920c4b2e8618e626",
+        "path": "C:\\Users\\USER\\.codex\\skills\\investment-team",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "management-deep-dive",
+        "source_skill_sha256": "77cd31f1fa8184ca8a0eb6b3573d9107d7cede0a9a78ba4dcb4dda4063024787",
+        "installed_skill_sha256": "b26907727c7edc621c83ac58e14f6ef27e2a5cb8235b3932b1afdbcca4b071d6",
+        "path": "C:\\Users\\USER\\.codex\\skills\\management-deep-dive",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "news-pulse",
+        "source_skill_sha256": "53d8c0301d5ddd828e1cbbe803acd0ba87e610e820384d5738d8409adbf1395b",
+        "installed_skill_sha256": "9bfe4418e433c0be253880a502dbc0e514803ae90d96ef50256b4cc7e8c0d65b",
+        "path": "C:\\Users\\USER\\.codex\\skills\\news-pulse",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "portfolio-review",
+        "source_skill_sha256": "7261b78e857f86bff6196571a4a17dbeb0d8bf2a8093d9dedb71de05fc2fa486",
+        "installed_skill_sha256": "844647821a921b439b7123c578765afb0ac4f0f4b996afdc37361ffb57de0b56",
+        "path": "C:\\Users\\USER\\.codex\\skills\\portfolio-review",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "private-company-research",
+        "source_skill_sha256": "2b708ce0544985b0a0fcf292a76007fd51a4defe9456d0ae252ff4ecb8b153ac",
+        "installed_skill_sha256": "eb14e73152b76b4c1ee81ce2b51193f1112860e3b3c668f01a6e4f11d640fe41",
+        "path": "C:\\Users\\USER\\.codex\\skills\\private-company-research",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "quality-screen",
+        "source_skill_sha256": "ea302e077cbf1ce635edcaab304bea1041ddc0557a350dfde8608bd52aeb103e",
+        "installed_skill_sha256": "c686bde39f01c5a08da3af8b457ac5df1cd15e72e3e2173424d818426d6ab21c",
+        "path": "C:\\Users\\USER\\.codex\\skills\\quality-screen",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "thesis-drift",
+        "source_skill_sha256": "28363374d4b03714bdc9f6b44a9aef0ebf6db0c45562f7d02a939249cf722a79",
+        "installed_skill_sha256": "2c880c2a68d5d528875c5f63f19bc5bfc31a95a741e4760f00a65df1346bfa5a",
+        "path": "C:\\Users\\USER\\.codex\\skills\\thesis-drift",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "thesis-tracker",
+        "source_skill_sha256": "08b70c839788dae680fa9503fde675e497364495b0b9ba8fb87505d6108b5017",
+        "installed_skill_sha256": "f94ac2d909a745569d280689ec7ea231011632678694029e1bfe972e1eb8f552",
+        "path": "C:\\Users\\USER\\.codex\\skills\\thesis-tracker",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      },
+      {
+        "name": "wechat-article",
+        "source_skill_sha256": "6b769fffc2cb3e27f83963f1f2afa9e0e6520fa7a4dd1dd7233a614331aa796e",
+        "installed_skill_sha256": "870510bcf8ce2d2523b69bc11486b12d8d2757bbc6aced006aa80d3eef538f26",
+        "path": "C:\\Users\\USER\\.codex\\skills\\wechat-article",
+        "adaptation": "compatibility pointer only; original frontmatter and body preserved",
+        "resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\ai-berkshire\\84075130ad4e"
+      }
+    ],
+    "tradingagents_adapter": "C:\\Users\\USER\\.codex\\skills\\tradingagents-review",
+    "tradingagents_resource_root": "C:\\Users\\USER\\.codex\\skill-resources\\tradingagents\\c4544913a14e",
+    "runtime_activated": false,
+    "weights_trained": false
+  },
+  "validation": {
+    "official_skill_validator": [
+      {
+        "skill": "bottleneck-hunter",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "deep-company-series",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "dyp-ask",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "earnings-review",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "earnings-team",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "era-alpha",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "financial-data",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "income-investment",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "industry-funnel",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "industry-research",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "investment-checklist",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "investment-memo-craft",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "investment-research",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "investment-team",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "management-deep-dive",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "news-pulse",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "portfolio-review",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "private-company-research",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "quality-screen",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "thesis-drift",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "thesis-tracker",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "wechat-article",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      },
+      {
+        "skill": "tradingagents-review",
+        "exit_code": 0,
+        "result": "Skill is valid!"
+      }
+    ],
+    "validator_interpreter": "C:/Users/USER/AppData/Local/Programs/Python/Python312/python.exe",
+    "original_files_unchanged": true,
+    "shared_resource_files_match": true,
+    "adaptation_scope": "compatibility pointer only",
+    "licenses_match": true,
+    "local_links_checked": 64,
+    "python_syntax_files": {
+      "ai-berkshire": 12,
+      "TradingAgents": 184
+    },
+    "all_checks_passed": true
+  }
+}

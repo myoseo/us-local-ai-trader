@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+  "revision": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license": "MIT",
+  "skills": 11,
+  "runtime": "adapted packaged prompts and locally computed chart signals",
+  "upstream_python_scripts_automatically_executed": false
+}

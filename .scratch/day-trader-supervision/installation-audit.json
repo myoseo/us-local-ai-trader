@@ -1,0 +1,269 @@
+{
+  "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+  "revision": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "checked_on_kst": "2026-10-30",
+  "skill_count": 11,
+  "checked_file_count": 29,
+  "files": [
+    {
+      "path": "LICENSE",
+      "upstream_blob": "ac31f09aba721de8d139c7bef3d5024421426472",
+      "vendor_exact": true,
+      "vendor_lf": true
+    },
+    {
+      "path": "README.md",
+      "upstream_blob": "74984ac15f40c47040aaa8ef1921690508847836",
+      "vendor_exact": true,
+      "vendor_lf": true
+    },
+    {
+      "path": "trader-alerts/SKILL.md",
+      "upstream_blob": "051743789685531bbbebb87e44ab88776d5fd3d8",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-alerts/alerts.example.json",
+      "upstream_blob": "74dab380722d80814d005c9b906b7e25ce527554",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-alerts/alerts.py",
+      "upstream_blob": "5c503a7e976c4ce2937c70a0fbd18ed126b3eb45",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-analyst/SKILL.md",
+      "upstream_blob": "9d9b95a4a722a348e50de6a7ae69956fe128b64f",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-analyst/facts.py",
+      "upstream_blob": "8dc27a68cff25e93e1ff1dae78a93a306ac9517a",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-analyst/metrics.example.json",
+      "upstream_blob": "524eb8472b9cdd18bbc30f646aaedba1e787c32f",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-broker/SKILL.md",
+      "upstream_blob": "da8522a13c4d58ea7f76902d8547cde3f00a45d3",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-broker/claude_desktop_config.example.json",
+      "upstream_blob": "b663c856590357f8630ca1165e8a91d846b0b79a",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-broker/ticket.py",
+      "upstream_blob": "721aa2bd73f7973b6ca19d21d047333077a217a7",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-budget/SKILL.md",
+      "upstream_blob": "e28ec39018f84187104a6130e2f393165f8b6705",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-budget/config.example.json",
+      "upstream_blob": "f02db426b5c96b2a6d43177e7f17fbcd3664226d",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-budget/size.py",
+      "upstream_blob": "1c9ba4749ed6fc178ee836af4381472ac59eae77",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-budget/targets.example.json",
+      "upstream_blob": "03c296d4004eeef168fe8017cf6a8064b5e56794",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-entry/SKILL.md",
+      "upstream_blob": "8eb646220bb13a2732838faaa829db514a0440fa",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-entry/entry.py",
+      "upstream_blob": "fa0ccc5493bff7481991cc63ec7a8b58aa62535e",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-exit/SKILL.md",
+      "upstream_blob": "3ba6e92a2511d9c422eb9db5261512e8e3d28377",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-exit/exit.py",
+      "upstream_blob": "e85a6ba1c570fff66daac95ce81f525913203f19",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-news/SKILL.md",
+      "upstream_blob": "45c4d616f6651f47edbb15f9d2f9319957e67a96",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-news/news.py",
+      "upstream_blob": "a9fdfe9e9d33115f7e853e466e34d5016e527356",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-pelosi/SKILL.md",
+      "upstream_blob": "f09348d540816d25620e339f00ee13169a0733a1",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-pelosi/ptr.py",
+      "upstream_blob": "54a445e96b50a3139e691d8c6ea22915e551797e",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-risk/SKILL.md",
+      "upstream_blob": "8628b2f24842ee32e3632a7b72d2f3e3f8c581ab",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-risk/check.py",
+      "upstream_blob": "2e51047392a491b30d3d49bcb504cd41bcee50fa",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-scanner/SKILL.md",
+      "upstream_blob": "96bc6a8906cdc4c29053430b123002f7be024eac",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-scanner/scan.py",
+      "upstream_blob": "3dfc5410f7ac923f7a2ce37eaa2cd32ea4b6f419",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-timemachine/SKILL.md",
+      "upstream_blob": "ecef8b13f13ac43e4bb8d79886faef05ea0fdf04",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    },
+    {
+      "path": "trader-timemachine/timemachine.py",
+      "upstream_blob": "026cc782034f4489af65b4f2d80d5edbb0c53ebc",
+      "vendor_exact": true,
+      "vendor_lf": true,
+      "installed_exact": true,
+      "installed_lf": true,
+      "installed_exists": true
+    }
+  ],
+  "upstream_commit_url": "https://github.com/Jakeschincariol/day-trader-skill/commit/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "all_skill_instructions_read": true,
+  "installed_skill_licenses_match": true,
+  "python_tools_syntax_checked": 11,
+  "guide_local_links_checked": 22
+}

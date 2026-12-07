@@ -1,0 +1,29 @@
+[schedule]
+timezone = "Asia/Seoul"
+hour = 22
+cadence = "daily"
+days = ["TU", "WE", "TH", "FR", "SA"]
+weekly_transition = "discuss_after_evaluation"
+
+[model]
+base = "Qwen/Qwen3-8B"
+baseline_ollama = "qwen3:8b"
+revision = "b968826d9c46dd6066d109eabc6255188de91218"
+
+[training]
+seed = 42
+rank = 8
+alpha = 16
+target_modules = ["q_proj", "v_proj"]
+max_sequence_length = 3072
+measure_token_budget = true
+max_steps = 64
+gradient_accumulation = 4
+learning_rate = 0.0001
+max_new_tokens = 512
+long_response_max_new_tokens = 900
+
+[evaluation]
+holdout_fraction = 0.2
+max_validation_examples = 35
+max_generation_cases = 16
